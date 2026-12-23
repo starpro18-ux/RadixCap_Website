@@ -919,6 +919,7 @@ h3 {
 
 .team-photo {
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 5;
   display: block;
   object-fit: cover;
