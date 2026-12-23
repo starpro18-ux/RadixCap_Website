@@ -85,6 +85,10 @@ main,
 }
 
 .content-page .page-hero {
+  min-height: 68vh;
+  display: grid;
+  align-content: center;
+  gap: 18px;
   padding-top: clamp(90px, 12vw, 170px);
   padding-bottom: clamp(70px, 10vw, 130px);
 }
@@ -128,14 +132,32 @@ main,
 }
 
 .content-page .page-nav a {
-  color: var(--olive-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 13px 20px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--ink);
   font-weight: 700;
   text-decoration: none;
+  transition: transform 260ms ease, box-shadow 260ms ease, background 260ms ease;
 }
 
-.content-page .page-nav a::after {
-  content: " ↗";
-  color: var(--gold);
+.content-page .page-nav a:first-child {
+  background: var(--gold);
+}
+
+.content-page .page-nav a:last-child {
+  border-color: rgba(255, 250, 240, 0.34);
+  color: var(--paper);
+}
+
+.content-page .page-nav a:hover,
+.content-page .page-nav a:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: var(--glow);
 }
 
 .content-page .fact-grid,
@@ -151,6 +173,16 @@ main,
   border: 1px solid rgba(41, 40, 36, 0.14);
   border-radius: 8px;
   background: rgba(255, 250, 240, 0.78);
+  transition: transform 280ms ease, box-shadow 280ms ease, border-color 280ms ease;
+}
+
+.content-page .fact-card:hover,
+.content-page .fact-card:focus-within,
+.content-page .link-card:hover,
+.content-page .link-card:focus-within {
+  transform: translateY(-4px);
+  border-color: rgba(215, 165, 69, 0.45);
+  box-shadow: var(--glow), 0 18px 40px rgba(53, 45, 28, 0.14);
 }
 
 .content-page .fact-card h3,
@@ -170,6 +202,11 @@ main,
   color: var(--olive-dark);
   font-weight: 800;
   text-decoration: none;
+}
+
+.content-page .link-card a::after {
+  content: " ↗";
+  color: var(--gold);
 }
 
 .content-page .link-card a:hover,
