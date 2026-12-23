@@ -90,6 +90,8 @@ main,
   align-content: center;
   gap: 18px;
   padding-top: clamp(90px, 12vw, 170px);
+  padding-left: clamp(20px, 6vw, 96px);
+  padding-right: clamp(20px, 6vw, 96px);
   padding-bottom: clamp(70px, 10vw, 130px);
 }
 
