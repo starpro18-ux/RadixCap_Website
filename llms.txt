@@ -13,7 +13,7 @@
 - [For allocators](https://radixinnovation.com/for-allocators/): Radix's approach to discipline, access, repeatability, and early-stage portfolio construction.
 - [Portfolio](https://radixinnovation.com/portfolio/): Representative companies across AI, fintech, health tech, prop tech, and consumer markets.
 - [Team](https://radixinnovation.com/team/): Radix leadership and the investor perspectives behind the first-signal approach.
-- [Media and podcasts](https://radixinnovation.com/media/): Podcast interviews with Jamal Trotman and Sean Robinson, plus related coverage.
+- [Media and podcasts](https://radixinnovation.com/media/): Radix's Substack, podcast interviews with Jamal Trotman and Sean Robinson, plus related coverage.
 
 ## Core facts
 
@@ -22,3 +22,4 @@
 - Follow-on investments: up to $150K, subject to continued conviction and company needs.
 - Focus areas: AI, fintech, health tech, blockchain, prop tech, future of work, and emerging consumer platforms.
 - Investment lens: founder insight, market pull, execution velocity, distribution, and expansion potential.
+- Substack: https://radixinnovationcap.substack.com/
