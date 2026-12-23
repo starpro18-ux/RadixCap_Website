@@ -522,6 +522,7 @@ h3 {
 
 .pillars,
 .signal-grid,
+.answer-grid,
 .team-grid,
 .portfolio-grid {
   display: grid;
@@ -533,8 +534,13 @@ h3 {
   margin-bottom: 40px;
 }
 
+.answer-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .pillars article,
 .signal-card,
+.answer-card,
 .team-card,
 .portfolio-card {
   border: 1px solid rgba(41, 40, 36, 0.14);
@@ -547,6 +553,7 @@ h3 {
 
 .pillars article:hover,
 .signal-card:hover,
+.answer-card:hover,
 .team-card:hover,
 .portfolio-card:hover {
   transform: translateY(-4px);
@@ -569,6 +576,7 @@ h3 {
 
 .pillars p,
 .signal-card p,
+.answer-card p,
 .team-card p,
 .portfolio-card p {
   color: var(--muted);
@@ -984,6 +992,7 @@ h3 {
   }
 
   .signal-grid,
+  .answer-grid,
   .portfolio-grid,
   .proof-strip,
   .timeline {

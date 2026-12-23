@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Sitemap: https://radixinnovation.com/sitemap.xml
+
+# Content-Signal is intentionally omitted until the site's AI-training policy
+# is confirmed by the owner.
