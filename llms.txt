@@ -1,6 +1,6 @@
 # Radix Innovation Capital | Investing at First Signal
 
-> Radix Innovation Capital is a Tampa-based early-stage venture capital firm investing at first signal across AI, fintech, health tech, blockchain, prop tech, future of work, and consumer.
+> Radix Innovation Capital is an early-stage venture capital firm investing at first signal across AI, fintech, health tech, blockchain, prop tech, future of work, and consumer.
 
 ## Main page
 
@@ -20,7 +20,7 @@
 - Stage: pre-seed and seed.
 - Initial checks: $50K–$80K.
 - Follow-on investments: up to $150K, subject to continued conviction and company needs.
-- Location: Tampa, Florida; investing across the United States.
+- Offices: Tampa, Florida and New York, New York; investing across the United States.
 - Focus areas: AI, fintech, health tech, blockchain, prop tech, future of work, and emerging consumer platforms.
 - Investment lens: founder insight, market pull, execution velocity, distribution, and expansion potential.
 - Substack: https://radixinnovationcap.substack.com/
